@@ -3634,7 +3634,7 @@ period,approved_percent,bd_percent,debit_reversal_success_percent,td_percent,tot
 2026-09,76.66,23.2,95.73,0.14,3.932903,759.542564,remitter,Airtel Payments Bank Limited,80.05,71.57
 2026-09,89.84,9.93,85.56,0.24,1.798787,483.165383,remitter,Indian Overseas Bank,66.36,42.37
 2026-09,86.58,13.08,75.69,0.34,2.283673,472.28146,remitter,Central Bank of India,31.25,0.0
-2026-09,87.21,12.71,95.28,0.08,1.331383,369.115856,remitter,UCO Bank,93.32,74.24
+2026-09,87.24,12.72,95.28,0.04,1.331383,368.98,remitter,UCO Bank,93.32,74.24
 2026-09,89.91,9.96,99.81,0.13,0.698892,309.406733,remitter,Federal Bank Ltd.,93.4,96.16
 2026-09,75.57,24.26,85.37,0.17,2.01313,291.374119,remitter,Fino Payments Bank Ltd.,86.57,0.0
 2026-09,84.59,15.09,72.79,0.32,1.31219,274.072084,remitter,Indusind Bank Ltd.,99.39,95.52
@@ -3669,3 +3669,53 @@ period,approved_percent,bd_percent,debit_reversal_success_percent,td_percent,tot
 2026-09,90.62,9.22,92.42,0.15,0.076047,32.05223,remitter,DBS Bank India Limited,17.69,90.18
 2026-09,100.0,0.0,0.0,0.0,0,31.853513,remitter,One Mobikwik Systems Limited,0.0,0.0
 2026-09,86.69,13.1,81.82,0.21,0.08926,30.403002,remitter,Equitas Small Finance Bank,15.35,54.7
+2026-10,89.18,9.72,91.64,1.09,20.46171,7160.288209,remitter,State Bank of India,97.89,86.55
+2026-10,85.54,14.14,97.25,0.32,6.230105,1902.874493,remitter,Bank of Baroda,71.84,80.29
+2026-10,92.66,7.31,99.24,0.03,4.195203,1858.703536,remitter,HDFC Bank Ltd.,86.05,99.32
+2026-10,88.69,10.97,79.93,0.34,6.336613,1657.481218,remitter,Union Bank of India,73.22,78.12
+2026-10,87.92,11.9,95.61,0.18,8.591859,1626.995261,remitter,Punjab National Bank,88.23,83.42
+2026-10,90.44,9.4,91.99,0.16,4.418502,1343.571997,remitter,Canara Bank,96.39,98.17
+2026-10,88.37,11.62,96.39,0.02,3.309281,1279.011916,remitter,Kotak Mahindra Bank,92.3,97.52
+2026-10,92.39,7.58,98.17,0.03,2.58044,1131.923114,remitter,Axis Bank Ltd.,96.52,97.97
+2026-10,79.43,19.42,85.75,1.15,7.142833,983.08054,remitter,India Post Payments Bank Limited,95.79,97.6
+2026-10,87.62,12.15,90.71,0.24,3.284054,914.757954,remitter,Indian Bank,98.27,94.81
+2026-10,94.94,5.05,98.69,0.01,1.642074,858.310269,remitter,ICICI Bank Ltd.,98.47,85.48
+2026-10,89.54,10.12,73.29,0.34,4.187919,837.779753,remitter,Bank of India,9.51,49.37
+2026-10,80.64,19.26,98.9,0.09,4.202019,736.655641,remitter,Airtel Payments Bank Limited,80.25,68.32
+2026-10,89.35,10.58,97.28,0.07,1.85047,515.522201,remitter,Indian Overseas Bank,99.33,92.59
+2026-10,86.53,13.15,82.97,0.32,2.464088,513.019335,remitter,Central Bank of India,22.04,0.0
+2026-10,86.97,13.0,97.14,0.03,1.571494,389.171316,remitter,UCO Bank,90.6,72.56
+2026-10,89.38,10.58,99.15,0.04,0.815889,320.441963,remitter,Federal Bank Ltd.,99.61,99.38
+2026-10,76.36,23.47,83.86,0.18,2.377179,306.051212,remitter,Fino Payments Bank Ltd.,94.06,0.0
+2026-10,89.76,10.2,96.03,0.04,0.90503,296.088954,remitter,Bank of Maharashtra,99.58,70.22
+2026-10,84.11,15.26,64.73,0.63,1.74895,295.091876,remitter,Indusind Bank Ltd.,93.65,99.12
+2026-10,89.87,9.65,85.04,0.48,0.829513,253.03174,remitter,IDBI Bank Ltd.,96.71,65.36
+2026-10,100.0,0.0,0.0,0.0,0,245.020556,remitter,Tri O Tech Solutions Private Limited,nan,99.6
+2026-10,92.73,7.19,85.05,0.08,0.395585,205.328271,remitter,IDFC Bank Ltd.,65.96,89.22
+2026-10,92.22,7.68,91.7,0.1,0.350307,189.675426,remitter,Yes Bank Ltd.,99.41,99.21
+2026-10,89.42,10.53,70.11,0.05,0.447128,176.364451,remitter,Karnataka Bank Ltd.,79.82,0.0
+2026-10,94.44,5.47,98.57,0.09,0.397448,136.259517,remitter,Slice Small Finance Bank Limited,96.93,99.73
+2026-10,91.94,7.83,70.09,0.23,0.530606,135.339767,remitter,The Jammu & Kashmir Bank Limited,78.29,61.88
+2026-10,87.12,10.61,66.1,2.27,1.621525,121.559797,remitter,Baroda U.P. Bank,37.22,0.0
+2026-10,91.48,8.34,87.0,0.18,0.409208,119.655397,remitter,Karur Vysya Bank,33.47,0.0
+2026-10,93.44,6.5,96.22,0.07,0.514916,115.812212,remitter,Bandhan Bank Limited,62.13,94.76
+2026-10,84.43,15.5,92.58,0.08,0.389527,110.441152,remitter,AU Small Finance Bank,92.88,57.28
+2026-10,77.95,21.79,98.61,0.26,1.132918,102.089803,remitter,Jio Payments Bank Ltd,31.69,96.88
+2026-10,92.4,7.48,94.23,0.12,0.22035,93.761276,remitter,The South Indian Bank Limited,95.2,99.29
+2026-10,78.67,21.12,95.13,0.2,0.757195,81.393713,remitter,NSDL Payments Bank Limited,6.93,0.0
+2026-10,82.65,16.58,78.77,0.77,0.639849,81.35823,remitter,Rajasthan Marudhara Gramin Bank,90.78,1.17
+2026-10,85.37,13.72,76.69,0.92,0.444416,81.132077,remitter,Punjab And Sind Bank,97.51,99.22
+2026-10,89.98,9.63,91.54,0.39,0.192301,74.640085,remitter,Tamilnad Mercantile Bank Limited,19.27,6.12
+2026-10,91.89,7.55,84.13,0.56,0.365801,73.597573,remitter,Kerala Gramin Bank,96.64,97.55
+2026-10,85.04,14.7,86.75,0.26,0.277769,73.192122,remitter,Ujjivan Small Finance Bank Limited,58.32,88.52
+2026-10,87.66,12.16,82.87,0.19,0.352417,71.136193,remitter,Karnataka Gramin Bank,3.54,97.69
+2026-10,90.71,9.07,99.78,0.22,0.187272,69.170452,remitter,City Union Bank,100.0,99.44
+2026-10,88.17,11.63,90.69,0.2,0.24233,59.568049,remitter,Chaitanya Godavari Grameena Bank,74.79,0.0
+2026-10,85.57,13.04,57.42,1.39,0.358856,57.863964,remitter,Telangana Grameena Bank,33.99,88.11
+2026-10,84.8,14.19,53.01,1.01,0.229507,49.508382,remitter,Maharashtra Gramin Bank,92.9,32.92
+2026-10,91.61,7.93,84.48,0.46,0.111351,39.348977,remitter,Saraswat Co-Operative Bank,57.7,0.0
+2026-10,94.96,3.97,67.68,1.06,0.209547,36.421744,remitter,Esaf Small Finance Bank Ltd,61.81,89.57
+2026-10,100.0,0.0,0.0,0.0,0,35.651842,remitter,One Mobikwik Systems Limited,nan,nan
+2026-10,86.42,12.97,92.06,0.61,0.175936,34.843519,remitter,Sarva Haryana Gramin Bank,64.6,0.0
+2026-10,90.72,9.06,91.16,0.22,0.099463,33.337079,remitter,DBS Bank India Limited,20.12,94.01
+2026-10,86.52,13.23,77.84,0.25,0.114256,31.902453,remitter,Equitas Small Finance Bank,71.29,55.34
