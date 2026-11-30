@@ -38,3 +38,4 @@
 2026-11-17 09:30 OK new atmids=none revised=none total_months=186 upi_changed=0 gsheet=ok
 2026-11-18 06:26 OK new atmids=none revised=none total_months=186 upi_changed=1 gsheet=ok
 2026-11-26 13:00 OK new atmids=[188] revised=none total_months=187 upi_changed=8 gsheet=ok
+2026-11-30 14:10 OK new atmids=none revised=none total_months=187 upi_changed=0 gsheet=skipped
