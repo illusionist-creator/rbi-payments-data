@@ -6188,7 +6188,7 @@ period,bank_name,is_total,value_cr,volume_mn
 2026-09,The South Indian Bank Limited,False,13748.06,84.36
 2026-09,Jio Payments Bank Ltd,False,3444.91,76.68
 2026-09,Tamilnad Mercantile Bank Limited,False,9682.07,65.22
-2026-09,Punjab And Sind Bank,False,7414.33,65.13
+2026-09,Punjab & Sind Bank,False,7414.33,65.13
 2026-09,Rajasthan Marudhara Gramin Bank,False,6592.39,64.65
 2026-09,Kerala Gramin Bank,False,6987.14,63.78
 2026-09,NSDL Payments Bank Limited,False,2368.11,61.19
@@ -6204,6 +6204,8 @@ period,bank_name,is_total,value_cr,volume_mn
 2026-09,DBS Bank India Limited,False,4439.5,29.05
 2026-09,Sarva Haryana Gramin Bank,False,2742.94,28.89
 2026-09,Equitas Small Finance Bank,False,3422.54,26.36
+2026-09,Others,False,89671.52,679.3
+2026-09,Total,True,2937396.67,24068.38
 2026-10,State Bank of India,False,797808.22,6385.8
 2026-10,HDFC Bank Ltd.,False,331314.74,1722.19
 2026-10,Bank of Baroda,False,181943.89,1627.73
@@ -6229,15 +6231,15 @@ period,bank_name,is_total,value_cr,volume_mn
 2026-10,IDFC Bank Ltd.,False,26360.49,190.4
 2026-10,Yes Bank Ltd.,False,25814.73,174.92
 2026-10,Karnataka Bank Ltd.,False,20575.56,157.71
-2026-10,Slice Small Finance Bank Limited,False,9639.49,128.69
+2026-10,slice small Finance Bank Limited,False,9639.49,128.69
 2026-10,The Jammu & Kashmir Bank Limited,False,14011.91,124.43
 2026-10,Karur Vysya Bank,False,19759.87,109.46
 2026-10,Bandhan Bank Limited,False,19616.14,108.21
 2026-10,Baroda U.P. Bank,False,8452.03,105.91
-2026-10,Au Small Finance Bank,False,14065.24,93.24
+2026-10,AU Small Finance Bank,False,14065.24,93.24
 2026-10,The South Indian Bank Limited,False,14025.09,86.63
 2026-10,Jio Payments Bank Ltd,False,3703.42,79.58
-2026-10,Punjab And Sind Bank,False,8055.47,69.26
+2026-10,Punjab & Sind Bank,False,8055.47,69.26
 2026-10,Kerala Gramin Bank,False,7275.43,67.63
 2026-10,Rajasthan Marudhara Gramin Bank,False,7030.57,67.24
 2026-10,Tamilnad Mercantile Bank Limited,False,9971.03,67.16
@@ -6250,7 +6252,9 @@ period,bank_name,is_total,value_cr,volume_mn
 2026-10,Maharashtra Gramin Bank,False,4756.6,41.98
 2026-10,Saraswat Co-Operative Bank,False,4594.19,36.05
 2026-10,One Mobikwik Systems Limited,False,2737.75,35.65
-2026-10,Esaf Small Finance Bank Ltd,False,4554.89,34.59
+2026-10,ESAF Small Finance Bank Ltd,False,4554.89,34.59
 2026-10,DBS Bank India Limited,False,4656.39,30.24
 2026-10,Sarva Haryana Gramin Bank,False,2967.71,30.11
 2026-10,Equitas Small Finance Bank,False,3660.36,27.6
+2026-10,Others,False,96301.12,728.2
+2026-10,Total,True,3152929.46,25466.7

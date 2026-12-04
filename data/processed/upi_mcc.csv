@@ -3844,3 +3844,34 @@ period,description,mcc,type,type_name,value_in_cr,volume_in_mn
 2026-10,"Mens, womens and childrens uniforms and commercial clothing",5137,All Other Categories,top-mccs,8093.66,77.6
 2026-10,Others,,All Other Categories,top-mccs,429567.1699999999,3084.199999999999
 2026-10,Total,,All Other Categories,top-mccs,970693.25,16094.46
+2026-11,Groceries and supermarkets,5411,High Transacting Categories,top-mccs,93495.1,3980.79
+2026-11,Fast food restaurants,5814,High Transacting Categories,top-mccs,19606.71,1508.47
+2026-11,Eating places and restaurants,5812,High Transacting Categories,top-mccs,23540.2,1253.67
+2026-11,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",4814,High Transacting Categories,top-mccs,23865.54,821.16
+2026-11,Service stations (with or without ancillary services),5541,High Transacting Categories,top-mccs,46933.29,761.95
+2026-11,Bakeries,5462,High Transacting Categories,top-mccs,7783.09,492.41
+2026-11,Cigar shops and stands,5993,High Transacting Categories,top-mccs,3389,483.9
+2026-11,Drug stores and pharmacies,5912,High Transacting Categories,top-mccs,13258.28,321.5
+2026-11,Dairies,5451,High Transacting Categories,top-mccs,6678.67,267.92
+2026-11,Debt collection agencies,7322,High Transacting Categories,top-mccs,90797.04,259.48
+2026-11,Purchase of digital gold,5412,Medium Transacting Categories,top-mccs,3161.94,254.9
+2026-11,"Package shops beer, wine and liquor",5921,Medium Transacting Categories,top-mccs,9937.63,231.65
+2026-11,"Candy, nut and confectionery shops",5441,Medium Transacting Categories,top-mccs,3479.79,148.86
+2026-11,Online Marketplaces,5262,Medium Transacting Categories,top-mccs,8457.05,147.54
+2026-11,"Utilities electric, gas, water and sanitary",4900,Medium Transacting Categories,top-mccs,22271.21,135.5
+2026-11,Freezer and locker meat provisioners,5422,Medium Transacting Categories,top-mccs,4734.91,134.66
+2026-11,Family clothing shops,5651,Medium Transacting Categories,top-mccs,13817.56,129.49
+2026-11,Government services not elsewhere classified,9399,Medium Transacting Categories,top-mccs,9462.75,123.1
+2026-11,Variety stores,5331,Medium Transacting Categories,top-mccs,4955.98,116.04
+2026-11,Beauty and barber shops,7230,Medium Transacting Categories,top-mccs,2962.93,98.44
+2026-11,Mens and womens clothing shops,5691,All Other Categories,top-mccs,12319.11,93.31
+2026-11,"Drinking places (alcoholic beverages) bars, taverns, night-clubs, cocktail lounges and discothques",5813,All Other Categories,top-mccs,3724.29,90.5
+2026-11,Electronics repair shops,7622,All Other Categories,top-mccs,2498.17,87.31
+2026-11,Department stores,5311,All Other Categories,top-mccs,5766.41,86.92
+2026-11,Securities brokers and dealers,6211,All Other Categories,top-mccs,61734.73,85.61
+2026-11,Electronics shops,5732,All Other Categories,top-mccs,11776.89,85.29
+2026-11,"Mens, womens and childrens uniforms and commercial clothing",5137,All Other Categories,top-mccs,9013.66,82.83
+2026-11,"Digital Goods: Media, Books, Movies, Music",5815,All Other Categories,top-mccs,1895.77,75.9
+2026-11,Cosmetic Stores,5977,All Other Categories,top-mccs,3789.8,71.54
+2026-11,Others,,All Other Categories,top-mccs,435224.8800000001,3051.109999999997
+2026-11,Total,,All Other Categories,top-mccs,960332.38,15481.75

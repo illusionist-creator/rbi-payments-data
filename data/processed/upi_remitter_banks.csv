@@ -3690,7 +3690,7 @@ period,approved_percent,bd_percent,debit_reversal_success_percent,td_percent,tot
 2026-10,89.76,10.2,96.03,0.04,0.90503,296.088954,remitter,Bank of Maharashtra,99.58,70.22
 2026-10,84.11,15.26,64.73,0.63,1.74895,295.091876,remitter,Indusind Bank Ltd.,93.65,99.12
 2026-10,89.87,9.65,85.04,0.48,0.829513,253.03174,remitter,IDBI Bank Ltd.,96.71,65.36
-2026-10,100.0,0.0,0.0,0.0,0,245.020556,remitter,Tri O Tech Solutions Private Limited,nan,99.6
+2026-10,100.0,0.0,0.0,0.0,0,245.020556,remitter,Tri O Tech Solutions Private Limited,,99.6
 2026-10,92.73,7.19,85.05,0.08,0.395585,205.328271,remitter,IDFC Bank Ltd.,65.96,89.22
 2026-10,92.22,7.68,91.7,0.1,0.350307,189.675426,remitter,Yes Bank Ltd.,99.41,99.21
 2026-10,89.42,10.53,70.11,0.05,0.447128,176.364451,remitter,Karnataka Bank Ltd.,79.82,0.0
@@ -3715,7 +3715,7 @@ period,approved_percent,bd_percent,debit_reversal_success_percent,td_percent,tot
 2026-10,84.8,14.19,53.01,1.01,0.229507,49.508382,remitter,Maharashtra Gramin Bank,92.9,32.92
 2026-10,91.61,7.93,84.48,0.46,0.111351,39.348977,remitter,Saraswat Co-Operative Bank,57.7,0.0
 2026-10,94.96,3.97,67.68,1.06,0.209547,36.421744,remitter,Esaf Small Finance Bank Ltd,61.81,89.57
-2026-10,100.0,0.0,0.0,0.0,0,35.651842,remitter,One Mobikwik Systems Limited,nan,nan
+2026-10,100.0,0.0,0.0,0.0,0,35.651842,remitter,One Mobikwik Systems Limited,,
 2026-10,86.42,12.97,92.06,0.61,0.175936,34.843519,remitter,Sarva Haryana Gramin Bank,64.6,0.0
 2026-10,90.72,9.06,91.16,0.22,0.099463,33.337079,remitter,DBS Bank India Limited,20.12,94.01
 2026-10,86.52,13.23,77.84,0.25,0.114256,31.902453,remitter,Equitas Small Finance Bank,71.29,55.34
