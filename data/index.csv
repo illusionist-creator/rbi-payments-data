@@ -12,7 +12,7 @@ atmid,label,year,month,revised,xls_url,xls_size,pdf_url,pdf_size,has_html_table
 11,Bank-wise ATM/POS/Card Statistics - January 2012,2012,1,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/BATMP140312.xls,28 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/BATMP140312.pdf,13 kb,1
 12,Bank-wise ATM/POS/Card Statistics - February 2012,2012,2,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/BATMP230412.xls,29 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/BATMP230412.pdf,83 kb,1
 13,Bank-wise ATM/POS/Card Statistics - March 2012,2012,3,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/BATMP080612.xls,39 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/BATMP080612.pdf,56 kb,1
-14,FETCH_FAILED,,,,,,,,
+14,Bank-wise ATM/POS/Card Statistics - April 2012,2012,4,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMS08062012.xls,35 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMS08062012.pdf,79 kb,1
 15,Bank-wise ATM/POS/Card Statistics - May 2012,2012,5,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMS04072012.xls,46 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMS04072012.pdf,9 kb,1
 16,Bank-wise ATM/POS/Card Statistics - June 2012,2012,6,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMS26062012.xls,39 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMS26062012.pdf,15 kb,1
 17,Bank-wise ATM/POS/Card Statistics - July 2012,2012,7,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMS13092012.xls,74 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMS13092012.pdf,47 kb,1
@@ -39,7 +39,7 @@ atmid,label,year,month,revised,xls_url,xls_size,pdf_url,pdf_size,has_html_table
 38,Bank-wise ATM/POS/Card Statistics - March - 2014,2014,3,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/AC060614FS.xls,41 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/AC060614FS.pdf,79 kb,1
 39,Bank-wise ATM/POS/Card Statistics - May - 2014,2014,5,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATC280814FS.xls,48 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATC280814FS.pdf,79 kb,1
 40,Bank-wise ATM/POS/Card Statistics - June - 2014,2014,6,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCS180914.xls,42 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMCS180914.pdf,79 kb,1
-41,FETCH_FAILED,,,,,,,,
+41,Bank-wise ATM/POS/Card Statistics - August - 2014,2014,8,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCSA300814.xls,41 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMCSA300814.pdf,14 kb,1
 42,Bank-wise ATM/POS/Card Statistics - October - 2014,2014,10,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCSO3110214.xls,48 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMCSO3110214.pdf,15 kb,1
 43,"Bank-wise ATM/POS/Card Statistics - September, 2014",2014,9,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCS181214_SEP14.xls,48 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMCS181214_SEP14.pdf,80 kb,1
 44,Bank-wise ATM/POS/Card Statistics - July - 2014,2014,7,0,https://rbidocs.rbi.org.in/rdocs/ATM/DOCs/ATMCS310714.xls,64 kb,https://rbidocs.rbi.org.in/rdocs/ATM/PDFs/ATMCS310714.pdf,75 kb,1
