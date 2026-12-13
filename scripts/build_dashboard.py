@@ -56,12 +56,19 @@ def bank_key(s):
     return BANK_KEY_ALIASES.get(k, k)
 
 
+# NPCI respells apps from month to month ('Google Pay', 'GooglePay', 'Phone Pe'), so aliases match with spaces ignored
+UPI_ALIASES_NOSPACE = {k.replace(" ", ""): v for k, v in UPI_ALIASES.items()}
+
+
+def upi_alias(s):
+    return UPI_ALIASES_NOSPACE.get(re.sub(r"[^A-Z0-9.]", "", str(s).upper()))
+
+
 def clean_name(s):
     s = re.sub(r"[#*]+", "", str(s)).strip()
     s = re.sub(r"\s*\(.*?\)\s*", " ", s).strip()
     s = re.sub(r"\s+", " ", s)
-    key = re.sub(r"[^A-Z0-9 .]", "", s.upper()).strip()
-    return UPI_ALIASES.get(key, s)
+    return upi_alias(s) or s
 
 
 def series_block(df, name_col, months, cols, top=12, min_months=1):
@@ -71,7 +78,7 @@ def series_block(df, name_col, months, cols, top=12, min_months=1):
     df["_k"] = df[name_col].map(name_key)
     # display name: the alias if one exists, else the most recent spelling NPCI used
     latest_spelling = df.sort_values("period").groupby("_k")[name_col].last().map(clean_name)
-    aliased = df.groupby("_k")[name_col].agg(lambda x: next((UPI_ALIASES[k] for k in x.map(lambda v: re.sub(r"[^A-Z0-9 .]", "", clean_name(v).upper()).strip()) if k in UPI_ALIASES), None))
+    aliased = df.groupby("_k")[name_col].agg(lambda x: next((a for a in x.map(lambda v: upi_alias(clean_name(v))) if a), None))
     df["_n"] = df["_k"].map(aliased.fillna(latest_spelling))
     g = df.groupby(["_n", "period"])[cols].sum(min_count=1).reset_index()
     latest = g.period.max()                                   # last month that has rows for this table
